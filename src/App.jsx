@@ -1,4 +1,6 @@
 
+import ComponentLifeCycle1 from './Component Life Cycle/ComponentLifeCycle1'
+import ComponentLifeCycle2 from './Component Life Cycle/ComponentLifeCycle2'
 import About from './context api/About'
 import Contact from './context api/Contact'
 import ThemeConsumer from './context api/ThemeConsumer'
@@ -22,11 +24,13 @@ function App() {
       {/* <ChildComp1/>
       <ChildComp2/>
     </ParentWrapper> */}
-    <ThemeProvider>
+    {/* <ThemeProvider>
       <ThemeConsumer/>
       <Contact/>
       <About/>
-    </ThemeProvider>
+    </ThemeProvider> */}
+    {/* <ComponentLifeCycle1/> */}
+    <ComponentLifeCycle2/>
     </>
   )
 }
