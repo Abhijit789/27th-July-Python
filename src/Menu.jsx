@@ -46,7 +46,7 @@ function Menu() {
                         {
                             filMenu.map(menu=>{
 
-                                return <div className="col-5">
+                                return <div className="col-5 flex-wrap">
                                 
                                 <div className="card">
                             <div className="card-header">
