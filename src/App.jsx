@@ -6,6 +6,8 @@ import About from './context api/About'
 import Contact from './context api/Contact'
 import ThemeConsumer from './context api/ThemeConsumer'
 import ThemeProvider from './context api/ThemeProvider'
+import UncontrolledComp from './controlled vs uncontrolled compo/UncontrolledComp'
+import ContactForm from './form binding/Contact'
 import ListRendering1 from './list rendering/ListRendering1'
 import ListRendering2 from './list rendering/ListRendering2'
 import Menu from './Menu'
@@ -34,7 +36,10 @@ function App() {
     {/* <ComponentLifeCycle1/> */}
     {/* <ComponentLifeCycle2/> */}
     {/* <ComponentLifeCycle3/> */}
-    <CounterApplication/>
+    {/* <CounterApplication/> */}
+    {/* <UncontrolledComp/> */}
+    {/* <Contact/> */}
+    <ContactForm/>
     </>
   )
 }
